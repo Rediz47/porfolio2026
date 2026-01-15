@@ -1,0 +1,8 @@
+{
+  "name": "Luka - Premium Dev Portfolio",
+  "description": "A high-end, dark-mode personal portfolio for a Frontend Developer featuring advanced animations, Gemini 3 Pro AI integration with image analysis and thinking mode.",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
